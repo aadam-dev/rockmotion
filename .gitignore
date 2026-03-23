@@ -44,4 +44,6 @@ next-env.d.ts
 .claude/
 CLAUDE.md
 AGENTS.md
+claude.md
+agents.md
 docs/
